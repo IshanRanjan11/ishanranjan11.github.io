@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ishan Ranjan — AI Video Creator</title>
+<style>
+:root{--bg:#f8f9fc;--card:#fff;--tx:#12151f;--mut:#5d6578;--bl:#2563eb;--pu:#9333ea;--bd:#e6e9f1;--sh:0 4px 18px rgba(30,40,90,.07);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--bd);z-index:5}
+nav .w{display:flex;gap:20px;align-items:center;height:60px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;margin-right:auto}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--bl),var(--pu));display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+nav a{color:var(--mut);text-decoration:none;font-size:14px}
+nav a.cta{background:var(--bl);color:#fff;padding:9px 16px;border-radius:10px;font-weight:600}
+.hero{text-align:center;padding:56px 0 32px}
+.pill{display:inline-block;background:var(--card);border:1px solid var(--bd);color:var(--pu);font-size:13px;font-weight:600;padding:6px 16px;border-radius:99px}
+h1{font-size:clamp(32px,8vw,56px);line-height:1.1;margin:20px 0 14px;letter-spacing:-.02em}
+h1 span{background:linear-gradient(90deg,var(--bl),var(--pu));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);max-width:620px;margin:0 auto 24px}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;background:var(--card);color:var(--tx);border:1px solid var(--bd);box-shadow:var(--sh)}
+.btn.p{background:var(--bl);color:#fff;border-color:var(--bl)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:30px;padding-top:24px;border-top:1px solid var(--bd)}
+.tools span{font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--bd)}
+section{padding:42px 0}
+.eyebrow{text-align:center;color:var(--bl);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(24px,5vw,34px);margin:6px 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;box-shadow:var(--sh);overflow:hidden;display:flex;flex-direction:column}
+.th{height:160px;display:grid;place-items:center;color:#fff;font-size:44px;position:relative}
+.th.a{background:linear-gradient(135deg,#1e3a8a,#6d28d9)}.th.b{background:linear-gradient(135deg,#be123c,#ea580c)}
+.th .badge{position:absolute;left:12px;top:12px;font-size:12px;font-weight:700;background:rgba(255,255,255,.2);padding:3px 11px;border-radius:99px}
+.bd{padding:22px;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 4px;font-size:19px}
+.card p{color:var(--mut);font-size:14.5px;margin:6px 0 16px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;padding:5px 13px;border-radius:99px;background:var(--bg);border:1px solid var(--bd)}
+.pad{padding:22px}
+.org{font-size:13px;font-weight:600;color:var(--bl);margin:0 0 8px}
+ul{margin:6px 0 0;padding-left:20px;color:var(--mut);font-size:14.5px}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+input,textarea{width:100%;margin-top:6px;padding:13px 14px;border:1px solid var(--bd);border-radius:12px;background:var(--bg);color:var(--tx);font:inherit}
+.send{display:block;text-align:center;background:var(--bl);color:#fff;padding:14px;border-radius:12px;font-weight:700;text-decoration:none}
+.note{font-size:13px;color:var(--mut);margin:0;text-align:center}
+footer{padding:32px 0 44px;border-top:1px solid var(--bd);color:var(--mut);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<span class="logo"><i>IR</i>Ishan Ranjan</span>
+<a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<a class="cta" href="#contact">Hire Me →</a>
+</div></nav>
+
+<header class="hero"><div class="w">
+<span class="pill">Hindi · Hinglish · Short-form video</span>
+<h1>AI video creator who <span>edits stories that hook.</span></h1>
+<p class="lead">I’m Ishan Ranjan. I create and edit Hinglish videos using AI tools, Adobe Premiere Pro, After Effects and DaVinci Resolve, and I plan, script and publish them on my own schedule.</p>
+<div class="btns"><a class="btn p" href="#work">See my work</a><a class="btn" href="https://youtube.com/@tuffglacius" target="_blank" rel="noopener">YouTube channel</a></div>
+<div class="tools"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Photoshop</span><span>Generative AI Tools</span><span>Prompt Engineering</span></div>
+</div></header>
+
+<main class="w">
+<section id="work">
+<div class="eyebrow">▶ Portfolio Works</div><h2>Featured Work</h2>
+<div class="grid">
+<div class="card"><div class="th a"><span class="badge">AI Ad</span>🎬</div><div class="bd"><h3>AI-Made Video Ad (Sample)</h3><p>A short video ad made with AI tools. Watch the sample on Google Drive.</p>
+<a class="btn p" style="text-align:center" href="https://drive.google.com/file/d/1CpI-jGLXeD-H4-e7kov4Qg_gS5srvSNl/view?usp=drivesdk" target="_blank" rel="noopener">Watch sample →</a></div></div>
+<div class="card"><div class="th b"><span class="badge">Channel</span>▶</div><div class="bd"><h3>Tuff Gang on YouTube</h3><p>My YouTube channel, where I create, edit and publish Hinglish videos with AI tools and video editing software.</p>
+<a class="btn p" style="text-align:center" href="https://youtube.com/@tuffglacius" target="_blank" rel="noopener">Visit channel →</a></div></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="eyebrow">⚙ Toolkit</div><h2>Skills &amp; Experience</h2>
+<div class="grid">
+<div class="card pad"><h3>Editing</h3><br><div class="chips"><span>Adobe Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>Video editing</span><span>Color grading</span><span>Captions &amp; subtitles</span></div></div>
+<div class="card pad"><h3>AI</h3><br><div class="chips"><span>Generative AI tools</span><span>AI video tools (Runway, Kling)</span><span>Prompt engineering</span></div></div>
+<div class="card pad"><h3>Design</h3><br><div class="chips"><span>Adobe Photoshop</span><span>Thumbnail design</span></div></div>
+<div class="card pad"><h3>Content</h3><br><div class="chips"><span>Scripting</span><span>Content planning</span><span>Publishing</span></div></div>
+<div class="card pad"><h3>Language</h3><br><div class="chips"><span>Hindi</span><span>Hinglish</span><span>English</span></div></div>
+<div class="card pad"><h3>Content Creator</h3><p class="org">Tuff Gang · YouTube</p><ul><li>Create and edit Hinglish videos using AI tools and video editing software</li><li>Plan, script and publish content on my own schedule</li></ul></div>
+</div>
+</section>
+
+<section id="contact"><div style="max-width:620px;margin:0 auto">
+<div class="eyebrow">✉ Get in touch</div><h2>Let’s work together</h2>
+<div class="card pad"><form onsubmit="return false">
+<div class="row"><div><label for="n">Your name</label><input id="n" placeholder="Jane Doe"></div><div><label for="e">Email address</label><input id="e" type="email" placeholder="jane@example.com"></div></div>
+<div><label for="s">Subject</label><input id="s" placeholder="Video internship / project"></div>
+<div><label for="m">Message</label><textarea id="m" rows="5" placeholder="Write your message here..."></textarea></div>
+<a class="send" id="send" href="mailto:ishanranjan101@gmail.com">Send Message ➤</a>
+<p class="note" id="sm">This opens your email app with the message ready to send to me.</p>
+</form></div></div></section>
+</main>
+<footer>© 2026 Ishan Ranjan · Patna, Bihar, India</footer>
+<script>
+(function(){var a=document.getElementById('send'),f=['n','e','s','m'].map(function(i){return document.getElementById(i)});
+function up(){var s=f[2].value||'Portfolio inquiry';var b='Name: '+f[0].value+'\nEmail: '+f[1].value+'\n\n'+f[3].value;
+a.href='mailto:ishanranjan101@gmail.com?subject='+encodeURIComponent(s)+'&body='+encodeURIComponent(b)}
+f.forEach(function(x){x.addEventListener('input',up)});
+a.addEventListener('click',function(e){if(!f[3].value.trim()){e.preventDefault();document.getElementById('sm').textContent='Please write a message first.'}});})();
+</script>
+</body>
+</html>
